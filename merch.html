@@ -19,8 +19,9 @@
     <link rel="stylesheet" href="assets/merch-cards.css" />
     <link rel="stylesheet" href="assets/eldr-pages.css" />
     <link rel="stylesheet" href="assets/eldr-analytics.css" />
+    <link rel="stylesheet" href="assets/merch-label.css" />
 </head>
-  <body class="merch-page">
+  <body class="merch-page md">
     <a class="skip-link" href="#main">Skip to content</a>
     <div aria-hidden="true" class="page-grain"></div>
 
@@ -60,65 +61,49 @@
       </nav>
     </header>
 
-    <main id="main" tabindex="-1">
-      <section aria-labelledby="merch-hero-title" class="merch-hero">
-        <div aria-hidden="true" class="merch-hero-art">
-          <span class="merch-hero-rune">E</span>
-          <span class="merch-hero-orbit"></span>
-          <span class="merch-hero-flare"></span>
-        </div>
-        <div class="shell merch-hero-layout">
-          <div class="merch-hero-copy">
-            <p class="eyebrow merch-eyebrow">
-              <span class="eyebrow-line"></span>
-              SUNNY ELDR × ELDR ÆSTHETIC
-            </p>
-            <h1 id="merch-hero-title">
-              WEAR
-              <br />
-              THE
-              <em>NORTH</em><span class="period">.</span>
-            </h1>
-            <p>
-              Official Sunny ELDR merchandise. Dark Nordic streetwear created
-              for those who refuse to stay silent.
-            </p>
-            <a class="button button-solid" href="#collection">
-              See the collection
-              <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg></span>
-            </a>
+    <main id="main">
+      <section class="md-hero" aria-labelledby="md-title">
+        <div class="md-wrap md-hero__grid">
+          <div>
+            <p class="md-eyebrow">Official Sunny ELDR merchandise</p>
+            <h1 id="md-title">Wear the<span>North.</span></h1>
+            <p class="md-lead">Dark Nordic streetwear from ELDR ÆSTHETIC — monochrome pieces carrying Sunny ELDR’s artwork, made to be worn far beyond the stage.</p>
+            <div class="md-hero__actions">
+              <a class="md-btn md-btn--solid" href="#collection">Shop the collection <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+              <a class="md-btn" href="#fit">Size &amp; fit guide</a>
+            </div>
+            <ul class="md-trust">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V5h8v2"/></svg>Printed to order</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Shipped by Printful</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z"/></svg>Secure Shopify checkout</li>
+            </ul>
           </div>
-          <div aria-hidden="true" class="merch-hero-index">
-            <span>04 / PIECES</span>
-            <span class="merch-hero-index-line"></span>
-            <span>HOODIES · TEE · CAP</span>
+          <div class="md-stage" aria-hidden="true">
+            <figure class="md-stage__main"><img src="assets/merch-card-still-here-back.jpg" alt="" width="900" height="900" fetchpriority="high" /><figcaption>STILL HERE · Hoodie</figcaption></figure>
+            <figure class="md-stage__side"><img src="assets/merch-card-tee-back.jpg" alt="" width="900" height="900" /><figcaption>BREAK THE SILENCE · Tee</figcaption></figure>
+            <p class="md-stage__tag"><small>New</small><strong>RIFTBORN</strong><span>Women’s Hoodie · €54.90</span></p>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="collection-title" class="merch-catalog section-pad" id="collection">
-        <div class="shell">
-          <div class="section-kicker">
-            <span class="section-index">01 / THE COLLECTION</span>
-            <span class="small-rule"></span>
-            <span>OFFICIAL SUNNY ELDR MERCHANDISE</span>
-          </div>
-          <div class="merch-catalog-heading">
+      <div class="md-band">
+        <ul class="md-wrap">
+          <li><strong>Four pieces</strong><span>Hoodies, tee and cap</span></li>
+          <li><strong>Made for you</strong><span>Produced after your order</span></li>
+          <li><strong>Size advice</strong><span>Fit notes on every piece</span></li>
+          <li><strong>Official shop</strong><span>Cart &amp; checkout at shop.sunnyeldr.com</span></li>
+        </ul>
+      </div>
+
+      <section class="md-section merch-catalog" id="collection" aria-labelledby="collection-title">
+        <div class="md-wrap">
+          <div class="md-head">
             <div>
-              <p class="overline">FOUR PIECES / ONE WORLD</p>
-              <h2 class="display-heading" id="collection-title">
-                Silence ends
-                <em>here.</em>
-              </h2>
+              <p class="md-eyebrow">The collection</p>
+              <h2 class="md-h2" id="collection-title">Silence ends <em>here.</em></h2>
+              <p class="md-lead">Choose your size right on the card — your cart and the secure checkout open in the official shop.</p>
             </div>
-            <p>
-              The official pieces from Sunny ELDR and ELDR ÆSTHETIC —
-              monochrome, uncompromising and made to be worn beyond the stage.
-              Choose your size here — cart and secure checkout run in the official shop.
-            </p>
           </div>
-
-
           <div class="eldr-shop__toolbar">
             <div class="eldr-shop__filters" role="group" aria-label="Product categories">
               <button type="button" data-card-filter="all" aria-pressed="true">All</button>
@@ -190,50 +175,73 @@
             </div>
           </article>
           </div>
-          <p class="merch-data-note">
-            Prices as of <time datetime="2026-11-29">29 Nov 2026</time>. The current price, taxes, shipping costs and
-            availability shown in the <a href="https://shop.sunnyeldr.com/" rel="noopener noreferrer" target="_blank">official shop</a> apply.
-          </p>
+          <p class="fine merch-data-note" style="margin-top:22px;color:var(--muted);font-size:12px">Prices as of <time datetime="2026-11-29">29 Nov 2026</time>. Current prices, taxes, shipping and availability in the <a href="https://shop.sunnyeldr.com/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">official shop</a> apply.</p>
         </div>
       </section>
 
-      <aside aria-label="Shop information" class="merch-trust">
-        <div class="shell merch-trust-inner">
-          <div>
-            <span aria-hidden="true">01</span>
-            <p><strong>OFFICIAL SHOP</strong><small>Cart and checkout at shop.sunnyeldr.com</small></p>
+      <section class="md-section" aria-labelledby="spot-title">
+        <div class="md-wrap md-spot">
+          <div class="md-spot__media">
+            <figure><img src="assets/merch-card-still-here-back.jpg" alt="STILL HERE hoodie — back print" width="900" height="900" loading="lazy" /><figcaption>Back print</figcaption></figure>
+            <figure><img src="assets/merch-card-still-here-sleeve.jpg" alt="STILL HERE hoodie — Æ mark on the left sleeve" width="900" height="900" loading="lazy" /><figcaption>Sleeve mark</figcaption></figure>
           </div>
           <div>
-            <span aria-hidden="true">02</span>
-            <p><strong>PRINTED TO ORDER</strong><small>Every piece is produced just for you</small></p>
-          </div>
-          <div>
-            <span aria-hidden="true">03</span>
-            <p><strong>OFFICIAL ARTIST MERCH</strong><small>Sunny ELDR × ELDR ÆSTHETIC</small></p>
+            <p class="md-eyebrow">In focus</p>
+            <h2 class="md-h2" id="spot-title">STILL <em>HERE</em></h2>
+            <p class="md-lead">Heavy black pullover hoodie. A small ELDR mark on the chest, the Æ on the left sleeve — and across the back, Sunny ELDR’s face half buried behind a curtain of running paint. Quiet from the front, loud from behind.</p>
+            <p class="md-price">€55.20 <small>Plus shipping</small></p>
+            <dl class="md-specs">
+              <div><dt>Material</dt><dd>65% ring-spun cotton · 35% polyester, soft cotton face</dd></div>
+              <div><dt>Fit</dt><dd>Unisex · classic cut · runs small — order one size up</dd></div>
+              <div><dt>Print</dt><dd>DTF · chest logo · sleeve mark · large back print</dd></div>
+              <div><dt>Sizes</dt><dd>XS – 4XL</dd></div>
+            </dl>
+            <a class="md-btn md-btn--solid" href="#still-here">Choose your size <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
           </div>
         </div>
-      </aside>
+      </section>
 
-      <section aria-labelledby="brand-story-title" class="merch-story">
-        <div class="shell merch-story-layout">
-          <div>
-            <p class="section-index">02 / BEYOND THE STAGE</p>
-            <h2 id="brand-story-title">
-              MADE TO BE
-              <br />
-              <em>WORN.</em>
-            </h2>
+      <section class="md-section" id="fit" aria-labelledby="fit-title">
+        <div class="md-wrap">
+          <div class="md-head">
+            <div>
+              <p class="md-eyebrow">Size &amp; fit</p>
+              <h2 class="md-h2" id="fit-title">Find the <em>right</em> size.</h2>
+              <p class="md-lead">Every piece fits a little differently. Check the note before you choose — full measurements are on each product page.</p>
+            </div>
           </div>
-          <div class="merch-story-copy">
-            <p>
-              ELDR ÆSTHETIC turns the raw energy of Sunny ELDR into wearable
-              pieces. Monochrome designs, heavy Nordic atmosphere and
-              uncompromising expression — made to be worn beyond the stage.
-            </p>
-            <a class="text-link" href="https://shop.sunnyeldr.com/" rel="noopener noreferrer" target="_blank">
-              Visit the official shop
-              <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"></path></svg></span>
-            </a>
+          <div class="md-fit">
+            <article><p class="md-fit__sizes">XS – 4XL</p><h3>STILL HERE Hoodie</h3><p class="md-fit__tip"><b></b>Runs small. Order one size up for the perfect fit.</p><a href="https://shop.sunnyeldr.com/products/still-here-oversized-hoodie" target="_blank" rel="noopener noreferrer">Measurements</a></article>
+            <article><p class="md-fit__sizes">S – 2XL</p><h3>BREAK THE SILENCE Tee</h3><p class="md-fit__tip"><b></b>Runs large. Order one size down for a regular fit.</p><a href="https://shop.sunnyeldr.com/products/break-the-silence-oversized-tee" target="_blank" rel="noopener noreferrer">Measurements</a></article>
+            <article><p class="md-fit__sizes">S – 2XL · US sizing</p><h3>RIFTBORN Women’s Hoodie</h3><p class="md-fit__tip"><b></b>US sizes run larger. In Europe, order one size down.</p><a href="https://shop.sunnyeldr.com/products/riftborn-sunny-eldr-damenhoodie" target="_blank" rel="noopener noreferrer">Measurements</a></article>
+            <article><p class="md-fit__sizes">S/M · L/XL</p><h3>Æ LOGO Flexfit Cap</h3><p class="md-fit__tip"><b></b>Stretch fit for head circumferences from 55.9 to 60.6 cm.</p><a href="https://shop.sunnyeldr.com/products/structured-twill-cap" target="_blank" rel="noopener noreferrer">Details</a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="md-section" aria-labelledby="faq-title">
+        <div class="md-wrap md-faq">
+          <div>
+            <p class="md-eyebrow">Good to know</p>
+            <h2 class="md-h2" id="faq-title">Questions &amp; <em>answers</em></h2>
+          </div>
+          <div>
+            <details open><summary>Where do I pay?</summary><p>Your cart and the secure checkout run in the official shop at <a href="https://shop.sunnyeldr.com/" target="_blank" rel="noopener noreferrer">shop.sunnyeldr.com</a>, powered by Shopify. This label website never handles payments.</p></details>
+            <details><summary>When will my order ship?</summary><p>Every piece is printed or embroidered after you order it and shipped by our production partner Printful. Delivery times and shipping costs are shown in the shop before you pay.</p></details>
+            <details><summary>Can I return an order?</summary><p>Your statutory right of withdrawal applies. All details are in the shop’s <a href="https://shop.sunnyeldr.com/policies/refund-policy" target="_blank" rel="noopener noreferrer">withdrawal policy</a>.</p></details>
+            <details><summary>Which size should I choose?</summary><p>See the size &amp; fit notes above: the STILL HERE hoodie runs small, the BREAK THE SILENCE tee runs large and RIFTBORN uses US sizing. Each product page lists the exact measurements.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="md-close" aria-labelledby="close-title">
+        <div class="md-wrap">
+          <p class="md-eyebrow">Sunny ELDR × ELDR ÆSTHETIC</p>
+          <h2 class="md-h2" id="close-title">Made after you order. <em>Worn beyond the stage.</em></h2>
+          <p class="md-lead">Pick your piece above or browse everything in the official shop.</p>
+          <div class="md-hero__actions">
+            <a class="md-btn md-btn--solid" href="#collection">Back to the collection</a>
+            <a class="md-btn" href="https://shop.sunnyeldr.com/" target="_blank" rel="noopener noreferrer">Official shop <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
           </div>
         </div>
       </section>
