@@ -1,0 +1,81 @@
+/* Product cards matching shop.sunnyeldr.com and sunnyeldr.com (graphite stage, Cinzel titles, size buttons). */
+@font-face {
+  font-family: "Cinzel";
+  src: url("fonts/Cinzel[wght].woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+.merch-catalog {
+  --card-bg: #0e0e0f;
+  --card-surface: #191b1d;
+  --card-stage: radial-gradient(ellipse at 50% 32%, #57524b, #2f2c29 82%);
+  --card-cream: #eee6d7;
+  --card-muted: #b4ab9f;
+  --card-border: #2f2d2a;
+  --card-line: rgba(238, 230, 215, 0.25);
+  --card-gold: #d7af80;
+  --card-ink: #15120f;
+  --card-display: "Cinzel", Georgia, serif;
+}
+
+.merch-catalog .sr-only {position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;}
+.eldr-shop__toolbar {display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 8px 0 24px;}
+.eldr-shop__filters {display: flex; flex-wrap: wrap; gap: 8px;}
+.eldr-shop__filters button {min-height: 40px; padding: 9px 18px; border: 1px solid var(--card-line); border-radius: 999px; background: transparent; color: var(--card-cream); font: 700 11px/1 "DM Sans", system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; cursor: pointer;}
+.eldr-shop__filters button:hover {border-color: var(--card-gold); color: var(--card-gold);}
+.eldr-shop__filters button[aria-pressed="true"] {background: var(--card-cream); border-color: var(--card-cream); color: var(--card-ink);}
+.eldr-shop__count {margin: 0; color: var(--card-muted); font-size: 12px;}
+.eldr-shop__grid {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.8vw, 22px); align-items: stretch;}
+
+.eldr-card {display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--card-border); border-radius: 18px; background: var(--card-surface); scroll-margin-top: 96px;}
+.eldr-card[hidden] {display: none;}
+.eldr-card:target {border-color: var(--card-gold);}
+.eldr-card__visual {position: relative; background: var(--card-stage); border-bottom: 1px solid var(--card-border);}
+.eldr-card__images {position: relative; aspect-ratio: 1; overflow: hidden;}
+.eldr-card__image {position: absolute; inset: 0; display: none; width: 100%; height: 100%; object-fit: cover;}
+.eldr-card__image.is-default {display: block;}
+.eldr-card:has(input[data-card-view]:checked) .eldr-card__image {display: none;}
+.eldr-card:has(input[value="front"]:checked) .eldr-card__image--front,
+.eldr-card:has(input[value="back"]:checked) .eldr-card__image--back,
+.eldr-card:has(input[value="right"]:checked) .eldr-card__image--right,
+.eldr-card:has(input[value="sleeve"]:checked) .eldr-card__image--sleeve {display: block;}
+.eldr-card__badge {position: absolute; top: 12px; left: 12px; z-index: 1; padding: 5px 10px; border-radius: 999px; background: var(--card-ink); color: var(--card-cream); font-size: 10px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase;}
+.eldr-card__views {position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 2px; margin: 0; padding: 3px; border: 0; border-radius: 999px; background: var(--card-ink); white-space: nowrap;}
+.eldr-card__views label {display: flex; align-items: center; justify-content: center; min-width: 58px; min-height: 32px; padding: 6px 12px; border-radius: 999px; color: var(--card-muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; cursor: pointer;}
+.eldr-card__views input:checked + label {background: var(--card-cream); color: var(--card-ink);}
+.eldr-card__views input:focus-visible + label,
+.eldr-card__sizes input:focus-visible + label {outline: 2px solid var(--card-gold); outline-offset: 2px;}
+
+.eldr-card__body {display: flex; flex: 1; flex-direction: column; padding: 18px 18px 20px;}
+.eldr-card__design {margin: 0; color: var(--card-gold); font-size: 10px; font-weight: 800; line-height: 1.6; letter-spacing: .16em; text-transform: uppercase;}
+.eldr-card__title {margin: 5px 0 12px; color: var(--card-cream); font: 400 clamp(19px, 1.7vw, 24px)/1.15 var(--card-display); letter-spacing: .01em; text-transform: none;}
+.eldr-card__attributes {display: flex; flex-wrap: wrap; gap: 6px;}
+.eldr-card__attributes span {padding: 5px 9px; border: 1px solid var(--card-line); border-radius: 999px; color: var(--card-muted); font-size: 10px; font-weight: 600; letter-spacing: .06em;}
+.eldr-card__price-area {display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-top: auto; padding: 18px 0 12px;}
+.eldr-card__price {margin: 0; color: var(--card-cream); font: 400 20px/1 var(--card-display); white-space: nowrap;}
+.eldr-card__shipping {color: var(--card-muted) !important; font-size: 11px; text-decoration: underline; text-decoration-color: var(--card-line); text-underline-offset: 3px;}
+.eldr-card__sizes {display: flex; flex-wrap: wrap; align-content: flex-start; gap: 6px; min-height: 98px; margin: 0 0 12px; padding: 0; border: 0; min-width: 0;}
+.eldr-card__sizes legend {width: 100%; margin-bottom: 7px; padding: 0; color: var(--card-muted); font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;}
+.eldr-card__sizes label {display: inline-flex; align-items: center; justify-content: center; min-width: 42px; height: 34px; padding: 0 10px; border: 1px solid var(--card-line); border-radius: 10px; color: var(--card-cream); font-size: 11px; font-weight: 700; letter-spacing: .04em; cursor: pointer;}
+.eldr-card__sizes label:hover {border-color: var(--card-gold); color: var(--card-gold);}
+.eldr-card__sizes input:checked + label {background: var(--card-cream); border-color: var(--card-cream); color: var(--card-ink);}
+.eldr-card__checkout {display: flex; align-items: center; justify-content: center; min-height: 48px; width: 100%; padding: 10px 16px; border-radius: 999px; background: var(--card-cream); color: var(--card-ink) !important; font-size: 11px; font-weight: 800; letter-spacing: .13em; text-align: center; text-transform: uppercase; text-decoration: none !important;}
+.eldr-card__checkout:hover {background: var(--card-gold);}
+.eldr-card__status {min-height: 18px; margin: 8px 0 0; color: var(--card-gold); font-size: 12px; text-align: center;}
+.eldr-card__details {display: block; margin-top: 4px; color: var(--card-muted) !important; font-size: 11px; text-align: center; text-decoration: underline; text-decoration-color: var(--card-line); text-underline-offset: 3px;}
+.eldr-card__details:hover {color: var(--card-gold) !important;}
+
+@media (max-width: 980px) {.eldr-shop__grid {grid-template-columns: repeat(2, minmax(0, 1fr));}}
+@media (max-width: 639px) {
+  .eldr-shop__filters {width: 100%; gap: 6px;}
+  .eldr-shop__filters button {flex: 1; padding-inline: 8px; font-size: 10px;}
+  .eldr-card__views label {min-width: 0; padding: 5px 9px; font-size: 9px; min-height: 28px;}
+  .eldr-card__attributes span {font-size: 9px; padding: 4px 7px;}
+  .eldr-card__price-area {flex-direction: column; align-items: flex-start; gap: 4px;}
+  .eldr-card__price {font-size: 17px;}
+  .eldr-card__sizes {min-height: 94px;}
+  .eldr-card__sizes label {min-width: 36px; height: 32px; padding: 0 7px; font-size: 10px;}
+  .eldr-card__checkout {min-height: 44px; padding-inline: 8px; font-size: 10px; letter-spacing: .08em;}
+}
+@media (max-width: 379px) {.eldr-shop__grid {grid-template-columns: 1fr;}}
