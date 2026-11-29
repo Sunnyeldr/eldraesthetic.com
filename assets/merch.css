@@ -228,7 +228,7 @@
   overflow: hidden;
   border: 1px solid rgba(244, 240, 233, 0.11);
   background:
-    radial-gradient(circle at 50% 36%, #252321 0, #141516 52%, #0e1012 100%);
+    radial-gradient(ellipse at 50% 32%, #57524b, #2f2c29 82%);
 }
 
 .merch-gallery-stage::after {
