@@ -3146,6 +3146,26 @@
     },
     {
       "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/de/c2adde86-5c0d-3bde-9025-e93eeb252cad/artwork.jpg/100x100bb.jpg",
+      "date": "2026-11-29",
+      "kind": "album",
+      "market": "de",
+      "name": "Tramp julen ind - Single",
+      "tracks": 1,
+      "url": "https://music.apple.com/de/album/6835033786"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/de/c2adde86-5c0d-3bde-9025-e93eeb252cad/artwork.jpg/100x100bb.jpg",
+      "date": "2026-11-29",
+      "kind": "album",
+      "market": "us",
+      "name": "Tramp julen ind - Single",
+      "tracks": 1,
+      "url": "https://music.apple.com/us/album/6835033786"
+    },
+    {
+      "artist": "Jara_nox",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/e3/f5/05e3f538-d254-b689-e98a-c878b1fb0897/artwork.jpg/100x100bb.jpg",
       "date": "2026-08-14",
       "kind": "track",
@@ -4083,6 +4103,26 @@
       "name": "Síðasti bekkr",
       "tracks": 5,
       "url": "https://music.apple.com/us/album/6835848704?i=6835848711"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/de/c2adde86-5c0d-3bde-9025-e93eeb252cad/artwork.jpg/100x100bb.jpg",
+      "date": "2026-11-29",
+      "kind": "track",
+      "market": "de",
+      "name": "Tramp julen ind",
+      "tracks": 1,
+      "url": "https://music.apple.com/de/album/6835033786?i=6835033787"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/de/c2adde86-5c0d-3bde-9025-e93eeb252cad/artwork.jpg/100x100bb.jpg",
+      "date": "2026-11-29",
+      "kind": "track",
+      "market": "us",
+      "name": "Tramp julen ind",
+      "tracks": 1,
+      "url": "https://music.apple.com/us/album/6835033786?i=6835033787"
     }
   ],
   "26RwT7kIoTnT8oT65MGS2P": [
