@@ -3166,6 +3166,26 @@
     },
     {
       "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/dc/2e/79dc2ecb-58a2-d391-e5d2-9fdbb250d15b/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "album",
+      "market": "de",
+      "name": "Glóð - Single",
+      "tracks": 1,
+      "url": "https://music.apple.com/de/album/6840631874"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/dc/2e/79dc2ecb-58a2-d391-e5d2-9fdbb250d15b/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "album",
+      "market": "us",
+      "name": "Glóð - Single",
+      "tracks": 1,
+      "url": "https://music.apple.com/us/album/6840631874"
+    },
+    {
+      "artist": "Jara_nox",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/e3/f5/05e3f538-d254-b689-e98a-c878b1fb0897/artwork.jpg/100x100bb.jpg",
       "date": "2026-08-14",
       "kind": "track",
@@ -4123,6 +4143,26 @@
       "name": "Tramp julen ind",
       "tracks": 1,
       "url": "https://music.apple.com/us/album/6835033786?i=6835033787"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/dc/2e/79dc2ecb-58a2-d391-e5d2-9fdbb250d15b/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "de",
+      "name": "Glóð",
+      "tracks": 1,
+      "url": "https://music.apple.com/de/album/6840631874?i=6840631875"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/dc/2e/79dc2ecb-58a2-d391-e5d2-9fdbb250d15b/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "us",
+      "name": "Glóð",
+      "tracks": 1,
+      "url": "https://music.apple.com/us/album/6840631874?i=6840631875"
     }
   ],
   "26RwT7kIoTnT8oT65MGS2P": [
