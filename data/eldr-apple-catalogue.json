@@ -1039,6 +1039,26 @@
       "name": "One Oath",
       "tracks": 5,
       "url": "https://music.apple.com/us/album/6835848704?i=6835848710"
+    },
+    {
+      "artist": "JØRN & SUNRIVA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/f7/36/a8f73635-82cd-49db-2fec-d710b01d7cf7/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "de",
+      "name": "Throne of Storms",
+      "tracks": 13,
+      "url": "https://music.apple.com/de/album/6839760580?i=6839761043"
+    },
+    {
+      "artist": "JØRN & SUNRIVA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/f7/36/a8f73635-82cd-49db-2fec-d710b01d7cf7/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "us",
+      "name": "Throne of Storms",
+      "tracks": 13,
+      "url": "https://music.apple.com/us/album/6839760580?i=6839761043"
     }
   ],
   "0Um7pcFDku2VNShSlfxy1B": [
@@ -6765,6 +6785,26 @@
       "name": "Rejs dig!",
       "tracks": 5,
       "url": "https://music.apple.com/us/album/6835848704?i=6835848705"
+    },
+    {
+      "artist": "JØRN & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/f7/36/a8f73635-82cd-49db-2fec-d710b01d7cf7/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "de",
+      "name": "The Last of Us",
+      "tracks": 13,
+      "url": "https://music.apple.com/de/album/6839760580?i=6839761031"
+    },
+    {
+      "artist": "JØRN & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/f7/36/a8f73635-82cd-49db-2fec-d710b01d7cf7/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-02",
+      "kind": "track",
+      "market": "us",
+      "name": "The Last of Us",
+      "tracks": 13,
+      "url": "https://music.apple.com/us/album/6839760580?i=6839761031"
     }
   ]
 }
