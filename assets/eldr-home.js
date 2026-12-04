@@ -1,3 +1,4 @@
+import {mixVideos} from "./eldr-video-mix.mjs?v=1";
 // ELDR ÆSTHETIC — homepage catalogue, videos, and opt-in playlist.
 import {
   ARTISTS, $, el, formatDate, isPublished, loadVideos, setupList,
@@ -97,17 +98,24 @@ function dashboardVideo(video) {
   return card;
 }
 
-loadVideos(12)
-  .then((all) => {
-    // JARA NOX's videos are featured on her profile rather than in this feed.
-    const videos = all.filter(video =>
-      video.artistKey !== "jara" && !/jara[\s_]*nox/i.test(video.artist || ""),
-    ).slice(0, 3);
-    if (videos.length) videoGrid.replaceChildren(...videos.map(dashboardVideo));
-  })
-  .catch(() => {
-    // The homepage already contains verified fallback videos.
-  });
+if (videoGrid) {
+  const backups = [...videoGrid.querySelectorAll("a.video[data-artist-key]")].map(card => ({
+    url: card.href,
+    title: card.dataset.title,
+    artist: $("p", card).textContent,
+    artistKey: card.dataset.artistKey,
+    handle: card.dataset.handle,
+    published: card.dataset.published,
+    thumbnail: $("img", card).src,
+  }));
+  loadVideos(50)
+    .then(all => {
+      if (all.length) videoGrid.replaceChildren(...mixVideos(all, backups).map(dashboardVideo));
+    })
+    .catch(() => {
+      // Keep the diverse, playable fallback cards already on the page.
+    });
+}
 
 setupPlaylist();
 
