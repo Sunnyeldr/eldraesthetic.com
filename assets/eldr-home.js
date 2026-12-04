@@ -2,7 +2,7 @@
 import {
   ARTISTS, $, el, formatDate, isPublished, loadVideos, setupList,
   setupPlaylist, typeLabel, videoCard, watchCatalogue,
-} from "./eldr-core.js?v=dashboard-1";
+} from "./eldr-core.js?v=dashboard-2";
 
 const videoGrid = $("[data-videos]");
 const releaseGrid = $("[data-releases]");

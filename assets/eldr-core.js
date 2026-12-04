@@ -1,4 +1,4 @@
-import {mergeCatalogues} from "./eldr-catalogue-merge.js?v=1";
+import {mergeCatalogues} from "./eldr-catalogue-merge.js?v=2";
 // ELDR ÆSTHETIC — shared catalogue helpers for the homepage and the artist pages. Reads the existing live feeds; it does not change them.
 export const SPOTIFY_WORKER = "https://eldr-aesthetic-music.sash-kelch.workers.dev/";
 export const YOUTUBE_FEED = "https://eldr-youtube-live.sash-kelch.workers.dev/latest";
