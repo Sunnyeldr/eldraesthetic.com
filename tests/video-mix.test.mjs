@@ -10,14 +10,14 @@ test('uses newest artist first, alternates artists, fills with next uploads', ()
   const lokyn = clip(5,'jara',22,'LOKYNVØID† – New video feat. Jara_nox','lokynvoi');
   const rynva = clip(6,'rynva',10);
   const sunriva = clip(7,'sunriva',8);
-  assert.deepEqual(mixVideos([...sunny, jara, lokyn, rynva], [sunriva, jara]).map(x => x.key), ['lokynvoid','sunny','jara','rynva','sunriva','sunny']);
-  assert.equal(mixVideos([lokyn], [])[0].artist, 'LOKYNVØID†');
+  assert.deepEqual(mixVideos([...sunny, jara, lokyn, rynva], [sunriva, jara]).map(x => x.key), ['sunny','jara','rynva','sunriva','sunny','sunny']);
+  assert.equal(mixVideos([lokyn], []).length, 0);
   assert.equal(mixVideos([jara], [])[0].artist, 'Jara_nox');
 });
-test('keeps fallback-only artists and rejects malformed links', () => {
+test('leaves out LOKYNVØID† and rejects malformed links', () => {
   const shared = clip(1,'jara',14,'Track with no named artist','lokynvoi');
   const fallback = clip(2,'lokynvoid',9,'Eldr undir húð','lokynvoi');
   const labeled = {...fallback, title:'LOKYNVØID† – Eldr undir húð'};
   const result = mixVideos([shared, {...fallback, url:'https://example.com'}], [labeled]);
-  assert.deepEqual(result.map(x => x.artist), ['Jara_nox / LOKYNVØID†','LOKYNVØID†']);
+  assert.deepEqual(result.map(x => x.artist), ['Jara_nox']);
 });

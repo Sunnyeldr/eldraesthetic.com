@@ -1,4 +1,4 @@
-import {mixVideos} from "./eldr-video-mix.mjs?v=1";
+import {mixVideos} from "./eldr-video-mix.mjs?v=2";
 // ELDR ÆSTHETIC — homepage catalogue, videos, and opt-in playlist.
 import {
   ARTISTS, $, el, formatDate, isPublished, loadVideos, setupList,

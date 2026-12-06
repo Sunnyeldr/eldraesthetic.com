@@ -1,4 +1,4 @@
-// Take one recent upload per artist before taking a second, newest artists first.
+// LOKYNVØID† uploads are left out. Take one recent upload per artist before taking a second, newest artists first.
 function identity(video) {
   const clean = value => String(value || "").toLowerCase().replace(/ø/g, "o").replace(/[^a-z0-9]/g, "");
   const key = clean(video.artistKey || video.artist);
@@ -7,7 +7,7 @@ function identity(video) {
     const jara = title.indexOf("jaranox");
     const lokyn = title.indexOf("lokynvoid");
     if (lokyn >= 0 && (jara < 0 || lokyn < jara)) return ["lokynvoid", "LOKYNVØID†"];
-    return ["jara", jara >= 0 ? "Jara_nox" : "Jara_nox / LOKYNVØID†"];
+    return ["jara", "Jara_nox"];
   }
   return [key || clean(video.handle) || "other", video.artist];
 }
@@ -18,6 +18,7 @@ export function mixVideos(live, backups, limit = 6) {
     const id = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/.exec(video.url)?.[1];
     if (!id || unique.has(id)) continue;
     const [key, artist] = identity(video);
+    if (key === "lokynvoid") continue; // LOKYNVØID† is not shown on the site.
     unique.set(id, { ...video, artist, key });
   }
   const groups = new Map();
