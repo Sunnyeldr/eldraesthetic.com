@@ -201,6 +201,26 @@
       "url": "https://music.apple.com/us/album/6836641715"
     },
     {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "de",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "us",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052"
+    },
+    {
       "artist": "SUNRIVA & Sunny ELDR",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/de/38/a0de38b3-7772-b127-056d-b4c16f66c3ca/artwork.jpg/100x100bb.jpg",
       "date": "2026-06-24",
@@ -1059,6 +1079,246 @@
       "name": "Throne of Storms",
       "tracks": 13,
       "url": "https://music.apple.com/us/album/6839760580?i=6839761043"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
     }
   ],
   "0Um7pcFDku2VNShSlfxy1B": [
@@ -1421,6 +1681,26 @@
       "name": "Gracias, México - EP",
       "tracks": 6,
       "url": "https://music.apple.com/us/album/6840169969"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "de",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "us",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052"
     },
     {
       "artist": "Rynva",
@@ -2641,6 +2921,246 @@
       "name": "Haltu fast!",
       "tracks": 5,
       "url": "https://music.apple.com/us/album/6835848704?i=6835848707"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
     }
   ],
   "0kLRThHL6uSbmGwEarlsKy": [
@@ -3203,6 +3723,46 @@
       "name": "Glóð - Single",
       "tracks": 1,
       "url": "https://music.apple.com/us/album/6840631874"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "de",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "us",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/02/b7/cb02b721-6c1a-0922-12b8-a7023bad9f36/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-10",
+      "kind": "album",
+      "market": "de",
+      "name": "STENDR - EP",
+      "tracks": 4,
+      "url": "https://music.apple.com/de/album/6837822349"
+    },
+    {
+      "artist": "Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/02/b7/cb02b721-6c1a-0922-12b8-a7023bad9f36/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-10",
+      "kind": "album",
+      "market": "us",
+      "name": "STENDR - EP",
+      "tracks": 4,
+      "url": "https://music.apple.com/us/album/6837822349"
     },
     {
       "artist": "Jara_nox",
@@ -4183,6 +4743,246 @@
       "name": "Glóð",
       "tracks": 1,
       "url": "https://music.apple.com/us/album/6840631874?i=6840631875"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
     }
   ],
   "26RwT7kIoTnT8oT65MGS2P": [
@@ -4805,6 +5605,26 @@
       "name": "Two North",
       "tracks": 10,
       "url": "https://music.apple.com/us/album/6836641715"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "de",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "album",
+      "market": "us",
+      "name": "Echoes of Yule",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052"
     },
     {
       "artist": "Sunny ELDR",
@@ -6805,6 +7625,246 @@
       "name": "The Last of Us",
       "tracks": 13,
       "url": "https://music.apple.com/us/album/6839760580?i=6839761031"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "An Empty Seat at Yule eirik",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559122"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BLOD OG TORDEN",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559061"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "BREAKWATER",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559056"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Christmas in the North",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559053"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Here Tonight",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559059"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & Eirik Stormborn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Invocation of Odin",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559057"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva, Jara_nox & LOKYNVØID†",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Jólafriðr",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559123"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Lyftið hornum!",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559124"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ride Through the Winter Sky",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559054"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Ring, Ring, Christmas Bells",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559055"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "Sól mín, ég bíð eftir þér",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559058"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "de",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/de/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "Sunny ELDR, SUNRIVA, Rynva & Jara_nox",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/f3/10/50f310dd-0694-be79-48f7-c21f3c334832/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-04",
+      "kind": "track",
+      "market": "us",
+      "name": "ÍSELDUR",
+      "tracks": 12,
+      "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
     }
   ]
 }
