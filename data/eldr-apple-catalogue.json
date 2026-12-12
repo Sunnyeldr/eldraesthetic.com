@@ -1319,6 +1319,26 @@
       "name": "ÍSELDUR",
       "tracks": 12,
       "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "WOLFBOND & SUNRIVA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "de",
+      "name": "WE JUST COLLECT",
+      "tracks": 4,
+      "url": "https://music.apple.com/de/album/6842687739?i=6842687742"
+    },
+    {
+      "artist": "WOLFBOND & SUNRIVA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "us",
+      "name": "WE JUST COLLECT",
+      "tracks": 4,
+      "url": "https://music.apple.com/us/album/6842687739?i=6842687742"
     }
   ],
   "0Um7pcFDku2VNShSlfxy1B": [
@@ -7945,6 +7965,46 @@
       "name": "ÍSELDUR",
       "tracks": 12,
       "url": "https://music.apple.com/us/album/6836559052?i=6836559060"
+    },
+    {
+      "artist": "WOLFBOND & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "de",
+      "name": "HUGARBAND!",
+      "tracks": 4,
+      "url": "https://music.apple.com/de/album/6842687739?i=6842687740"
+    },
+    {
+      "artist": "WOLFBOND & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "us",
+      "name": "HUGARBAND!",
+      "tracks": 4,
+      "url": "https://music.apple.com/us/album/6842687739?i=6842687740"
+    },
+    {
+      "artist": "WOLFBOND & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "de",
+      "name": "WE ARE THE VIKINGS",
+      "tracks": 4,
+      "url": "https://music.apple.com/de/album/6842687739?i=6842687741"
+    },
+    {
+      "artist": "WOLFBOND & Sunny ELDR",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/17/28/0e172880-c436-c10a-8134-386b46ff3c50/artwork.jpg/100x100bb.jpg",
+      "date": "2026-12-11",
+      "kind": "track",
+      "market": "us",
+      "name": "WE ARE THE VIKINGS",
+      "tracks": 4,
+      "url": "https://music.apple.com/us/album/6842687739?i=6842687741"
     }
   ]
 }
