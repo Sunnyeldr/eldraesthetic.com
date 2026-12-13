@@ -28,6 +28,9 @@
       if (!event.target.matches('input[name$="-size"]')) return;
       buy.href = `${SHOP}/cart/add?id=${encodeURIComponent(event.target.value)}&quantity=1`;
       status.textContent = "";
+      // larger sizes can cost more: show the price of the chosen size (same as in the shop)
+      const price = card.querySelector(".eldr-card__price");
+      if (price && event.target.dataset.price) price.textContent = `€${Number(event.target.dataset.price).toFixed(2)}`;
     });
     buy.addEventListener("click", (event) => {
       if (card.querySelector('input[name$="-size"]:checked')) return;
