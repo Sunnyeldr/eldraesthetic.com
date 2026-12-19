@@ -165,3 +165,19 @@ img{display:block;max-width:100%;object-fit:cover}
 @media(max-width:350px){
   .opening::before{margin-inline:0}
 }
+
+/* Physical music releases — shared CD catalogue */
+.eldr-cd-intro{color:var(--muted);max-width:70ch;line-height:1.55;margin-bottom:20px}
+.eldr-cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.eldr-cd-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:var(--surface-shadow)}
+.eldr-cd-card:hover,.eldr-cd-card:focus-visible{border-color:var(--accent)}
+.eldr-cd-cover{aspect-ratio:451/400;background:radial-gradient(ellipse at 50% 32%,#57524b,#2f2c29 82%);overflow:hidden}
+.eldr-cd-cover img{width:100%;height:100%;object-fit:contain}
+.eldr-cd-copy{display:grid;gap:8px;padding:clamp(12px,2vw,22px)}
+.eldr-cd-copy h3{font-family:Prata,Georgia,serif;font-weight:400;font-size:clamp(1.05rem,2vw,1.52rem)}
+.eldr-cd-bottom{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.eldr-cd-bottom strong{font-size:1.05rem}
+.eldr-cd-bottom .pill{min-height:36px;font-size:.75rem}
+.eldr-cd-note{color:var(--muted);font-size:.8rem;margin-top:16px}
+@media(max-width:640px){.eldr-cd-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.eldr-cd-copy .eyebrow{font-size:.59rem;letter-spacing:.08em}.eldr-cd-bottom{align-items:flex-start;flex-direction:column}.eldr-cd-bottom .pill{width:100%}}
+@media(max-width:350px){.eldr-cd-grid{grid-template-columns:1fr}}
